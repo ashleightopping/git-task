@@ -1,1 +1,1 @@
-alert ("Git is awesome!");
+alert ("Git is Awesome!");
